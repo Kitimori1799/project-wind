@@ -45,13 +45,6 @@
 
 ## 🚀 Быстрый старт
 
-```bash
-# 1. Клонируй репозиторий
-git clone https://github.com/твой-ник/wind-mp3-player.git
-cd wind-mp3-player
-
-# 2. Установи зависимости
-pip install just_playback keyboard pillow mutagen
-
-# 3. Запусти
-python main.py
+1. Положить любую музыку в дефолтную папку Music вашего пользоваателя.
+2. Распаковать build.for.windows.8-11.zip в любое удобное место.
+3. Перейти по пути build for windows 8-11\main.dist для запуска главного файла main.exe.
